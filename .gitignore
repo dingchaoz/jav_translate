@@ -1,0 +1,30 @@
+.DS_Store
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Codex/agent state
+.omx/
+
+# Temporary run outputs and benchmarks
+tmp/
+*.log
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Virtual environments
+.venv/
+venv/
+env/
+
